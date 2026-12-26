@@ -37,7 +37,7 @@
 		"@rollup/plugin-node-resolve": "^16.0.0",
 		"babel-eslint": "^10.1.0",
 		"eslint": "^9.19.0",
-		"globals": "^15.14.0",
+		"globals": "^17.15.1",
 		"has-util": "^1.0.2",
 		"mocha": "^11.1.0",
 		"rollup": "^4.34.0"
