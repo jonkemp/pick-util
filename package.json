@@ -40,7 +40,7 @@
 		"globals": "^15.14.0",
 		"has-util": "^1.0.2",
 		"mocha": "^11.1.0",
-		"rollup": "^4.34.0"
+		"rollup": "^5.2.1"
 	},
 	"dependencies": {
 		"@jonkemp/package-utils": "^1.0.8"
